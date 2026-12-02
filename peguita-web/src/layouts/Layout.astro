@@ -1,0 +1,106 @@
+---
+import "../styles/global.css";
+import WhatsAppBubble from "../components/WhatsAppBubble.astro";
+
+interface Props {
+  title?: string;
+  description?: string;
+}
+
+const {
+  title = "Peguita YA — Encuentra tu próxima pega en minutos",
+  description = "Peguita YA conecta tu talento con las mejores oportunidades. Encuentra trabajos y servicios cerca de ti, postula en segundos y cobra seguro.",
+} = Astro.props;
+---
+
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content={description} />
+    <meta name="theme-color" content="#7c3aed" />
+    <meta name="generator" content={Astro.generator} />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:locale" content="es_ES" />
+    <meta property="og:image" content="/og-peguita.png" />
+    <meta property="og:image:alt" content="Peguita YA — Trabajo realizado, trabajo pagado" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content="/og-peguita.png" />
+
+    <link rel="icon" type="image/png" sizes="192x192" href="/app-icon.png" />
+    <link rel="apple-touch-icon" href="/app-icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <title>{title}</title>
+  </head>
+
+  <body class="min-h-screen bg-white font-sans text-slate-900 antialiased">
+    <slot />
+
+    <WhatsAppBubble />
+
+    <div
+      data-easter-egg
+      class="easter-egg fixed inset-0 z-[300] items-center justify-center bg-slate-950/90 p-4 backdrop-blur-xl"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="easter-egg-title"
+      aria-hidden="true"
+    >
+      <div
+        data-easter-card
+        class="relative max-h-[90vh] w-full max-w-2xl overflow-y-auto rounded-3xl border border-blue-400/30 bg-black p-5 text-center shadow-2xl shadow-blue-500/20 sm:p-8"
+      >
+        <button
+          data-easter-close
+          type="button"
+          class="absolute right-4 top-4 z-10 grid h-9 w-9 place-items-center rounded-full border border-white/10 bg-white/5 text-slate-300 transition hover:border-blue-400/40 hover:bg-blue-500/10 hover:text-white"
+          aria-label="Cerrar huevo de pascua"
+        >
+          <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M6 6l12 12M18 6 6 18" />
+          </svg>
+        </button>
+
+        <p class="text-[10px] font-bold uppercase tracking-[0.35em] text-blue-400">
+          Huevo de pascua desbloqueado
+        </p>
+        <img
+          src="/limux-logo.png"
+          alt="Limux — Construimos confianza. Desarrollamos el futuro."
+          width="1200"
+          height="600"
+          loading="lazy"
+          decoding="async"
+          class="mx-auto mt-5 w-full max-w-lg"
+        />
+        <p class="mt-5 text-[10px] font-bold uppercase tracking-[0.35em] text-slate-500">
+          Hecho por
+        </p>
+        <h2 id="easter-egg-title" class="mt-2 text-2xl font-extrabold tracking-tight text-white sm:text-3xl">
+          Jesus Alberto Almanza Heredia
+        </h2>
+        <p class="mt-1 text-sm font-semibold text-blue-400">
+          Desarrollador FullStack
+        </p>
+      </div>
+    </div>
+
+    <div class="fx-scanlines" aria-hidden="true"></div>
+
+    <script>
+      import "../scripts/motion";
+    </script>
+  </body>
+</html>

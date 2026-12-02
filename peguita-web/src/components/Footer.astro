@@ -1,0 +1,220 @@
+---
+const year = new Date().getFullYear();
+
+const columns = [
+  {
+    title: "Producto",
+    links: [
+      { label: "Beneficios", href: "#beneficios" },
+      { label: "Peguita YA PRO", href: "#pro" },
+      { label: "Cómo funciona", href: "#como-funciona" },
+      { label: "Descargar app", href: "#descargar" },
+      { label: "Publicar una pega", href: "#descargar" },
+    ],
+  },
+  {
+    title: "Compañía",
+    links: [
+      { label: "Sobre nosotros", href: "#inicio" },
+      { label: "Contacto", href: "#contacto" },
+    ],
+  },
+  
+];
+
+const socials = [
+  {
+    label: "Instagram",
+    path: "M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 1.8.3 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1 .4 2.2.1 1.3.1 1.7.1 4.8s0 3.6-.1 4.9c0 1.2-.2 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1 .4-2.2.4-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2 0-1.8-.2-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1-.4-2.2-.1-1.3-.1-1.7-.1-4.9s0-3.6.1-4.8c0-1.2.2-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1-.4 2.2-.4 1.3-.1 1.7-.1 4.9-.1Zm0 1.8c-3.1 0-3.5 0-4.7.1-1.1 0-1.7.2-2.1.4-.5.2-.9.4-1.2.8-.4.3-.6.7-.8 1.2-.2.4-.3 1-.4 2.1-.1 1.2-.1 1.6-.1 4.7s0 3.5.1 4.7c0 1.1.2 1.7.4 2.1.2.5.4.9.8 1.2.3.4.7.6 1.2.8.4.2 1 .3 2.1.4 1.2.1 1.6.1 4.7.1s3.5 0 4.7-.1c1.1 0 1.7-.2 2.1-.4.5-.2.9-.4 1.2-.8.4-.3.6-.7.8-1.2.2-.4.3-1 .4-2.1.1-1.2.1-1.6.1-4.7s0-3.5-.1-4.7c0-1.1-.2-1.7-.4-2.1-.2-.5-.4-.9-.8-1.2-.3-.4-.7-.6-1.2-.8-.4-.2-1-.3-2.1-.4-1.2-.1-1.6-.1-4.7-.1Zm0 3.1a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 1.8a3.2 3.2 0 1 0 0 6.4 3.2 3.2 0 0 0 0-6.4Zm5.2-2.9a1.16 1.16 0 1 1 0 2.33 1.16 1.16 0 0 1 0-2.33Z",
+  },
+  {
+    label: "Facebook",
+    path: "M13.5 21v-7.5h2.5l.4-3h-2.9V8.6c0-.9.3-1.6 1.6-1.6h1.4V4.3c-.3 0-1.1-.1-2.1-.1-2.1 0-3.5 1.3-3.5 3.6v2.7H8.4v3h2.5V21h2.6Z",
+  },
+];
+---
+
+<footer id="contacto" class="relative overflow-hidden bg-slate-950 text-slate-300">
+  <div class="pointer-events-none absolute -top-40 left-1/2 h-96 w-[46rem] -translate-x-1/2 rounded-full bg-violet-600/20 blur-3xl"></div>
+  <div class="pointer-events-none absolute -bottom-32 right-0 h-80 w-80 rounded-full bg-fuchsia-600/10 blur-3xl"></div>
+
+  <div aria-hidden="true" class="pointer-events-none absolute inset-x-0 bottom-0 overflow-hidden">
+    <p
+      data-speed="0.9"
+      class="select-none whitespace-nowrap text-center text-[20vw] font-extrabold leading-none tracking-tighter text-white/[0.03]"
+    >
+      PEGUITA YA
+    </p>
+  </div>
+
+  <div class="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <div id="descargar" class="scroll-mt-28 border-b border-white/10 py-16 sm:py-20">
+      <div class="grid gap-10 lg:grid-cols-[1.15fr_0.85fr] lg:items-center">
+        <div>
+          <span
+            data-scramble
+            class="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-4 py-1.5 text-xs font-bold uppercase tracking-wider text-violet-200"
+          >
+            Totalmente GRATIS
+          </span>
+          <h2
+            data-split
+            class="mt-5 text-3xl font-extrabold tracking-tight text-white sm:text-4xl"
+          >
+            ¿Listo para encontrar tu próxima&nbsp;
+            <span class="bg-gradient-to-r from-violet-400 to-fuchsia-400 bg-clip-text text-transparent">
+              pega
+            </span>?
+          </h2>
+          <p data-reveal class="mt-4 max-w-xl text-base leading-relaxed text-slate-400 sm:text-lg">
+            Descarga Peguita YA y conecta con miles de oportunidades cerca de ti.
+            Tu talento merece ser visto.
+          </p>
+        </div>
+
+        <div
+          data-reveal
+          class="flex flex-col gap-3 sm:flex-row lg:flex-col xl:flex-row lg:justify-end"
+        >
+          <a
+            href="inicio"
+            data-magnetic
+            aria-label="Descargar Peguita YA en App Store"
+            class="group flex items-center justify-center gap-3 rounded-2xl bg-white px-5 py-3.5 text-slate-900 transition duration-300 hover:bg-violet-50 hover:shadow-xl hover:shadow-violet-500/20 sm:justify-start"
+          >
+            
+            <span class="text-left">
+              <span class="block text-base font-extrabold leading-tight">Descargar App</span>
+            </span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div
+      data-reveal
+      class="grid gap-12 py-14 md:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr_1fr]"
+    >
+      <div>
+        <a href="#inicio" class="group flex items-center gap-2.5" aria-label="Peguita YA, inicio">
+          <img
+            src="/app-icon.png"
+            alt=""
+            width="44"
+            height="44"
+            class="h-10 w-10 shrink-0 drop-shadow-[0_0_16px_rgba(34,211,238,0.25)] transition duration-300 group-hover:-rotate-6 group-hover:scale-105"
+          />
+          <span class="text-lg font-extrabold tracking-tight text-white">
+            Peguita <span class="text-violet-400">YA</span>
+          </span>
+        </a>
+        <p class="mt-5 max-w-xs text-sm leading-relaxed text-slate-400">
+          La forma más simple de conectar talento con oportunidades. Encuentra,
+          postula y cobra seguro.
+        </p>
+
+        <div class="mt-6 flex items-center gap-2">
+          {
+            socials.map((social) => (
+              <a
+                href="#"
+                aria-label={social.label}
+                class="grid h-10 w-10 place-items-center rounded-xl border border-white/10 bg-white/5 text-slate-400 transition duration-300 hover:-translate-y-0.5 hover:border-violet-400/40 hover:bg-violet-500/15 hover:text-violet-300"
+              >
+                <svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d={social.path} />
+                </svg>
+              </a>
+            ))
+          }
+        </div>
+      </div>
+
+      {
+        columns.map((column) => (
+          <div>
+            <h3 class="text-sm font-bold uppercase tracking-wider text-white">
+              {column.title}
+            </h3>
+            <ul class="mt-5 space-y-3">
+              {column.links.map((link) => (
+                <li>
+                  <a
+                    href={link.href}
+                    class="text-sm text-slate-400 transition hover:text-violet-300"
+                  >
+                    {link.label}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
+        ))
+      }
+    </div>
+
+    <div
+      class="flex flex-col items-center justify-between gap-4 border-t border-white/10 pt-8 pb-24 text-sm text-slate-500 sm:flex-row sm:py-8 sm:pr-24 2xl:pr-0"
+    >
+      <div class="flex flex-col items-center gap-2 sm:flex-row sm:gap-4">
+        <p>© {year} Peguita YA. Todos los derechos reservados.</p>
+        <span class="hidden h-1 w-1 rounded-full bg-white/20 sm:block" aria-hidden="true"></span>
+        <p
+          data-visit-widget
+          aria-live="polite"
+          title="Personas que han ingresado al portal (aproximado, una por navegador)"
+          class="flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.18em] text-slate-500"
+        >
+          <span class="relative flex h-1.5 w-1.5" aria-hidden="true">
+            <span
+              class="absolute inline-flex h-full w-full rounded-full bg-violet-400 opacity-75 motion-safe:animate-ping"
+            ></span>
+            <span class="relative inline-flex h-1.5 w-1.5 rounded-full bg-violet-500"></span>
+          </span>
+          <span class="tabular-nums text-slate-300" data-visit-count>—</span>
+          <span>visitantes</span>
+        </p>
+      </div>
+      <button
+        type="button"
+        data-easter-egg-trigger
+        aria-describedby="heart-tooltip"
+        class="group flex items-center gap-1.5 text-sm text-slate-500 transition hover:text-violet-300"
+      >
+        Hecho con
+        <span class="group/heart relative inline-flex">
+          <span class="heart-bounce inline-flex">
+            <svg
+              class="h-4 w-4 text-fuchsia-500 transition-transform duration-300 group-hover/heart:scale-125"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path
+                data-draw-heart
+                d="M11.65 20.5 4.9 13.9a4.5 4.5 0 0 1 6.4-6.32l.7.7.7-.7a4.5 4.5 0 0 1 6.4 6.32l-6.75 6.6a.5.5 0 0 1-.7 0Z"
+              />
+            </svg>
+          </span>
+          <span
+            id="heart-tooltip"
+            role="tooltip"
+            aria-hidden="true"
+            class="pointer-events-none absolute bottom-full left-1/2 z-20 mb-2 hidden -translate-x-1/2 whitespace-nowrap rounded-full border border-violet-400/30 bg-slate-950/95 px-2.5 py-1 text-[11px] font-semibold text-violet-100 opacity-0 shadow-lg shadow-violet-500/20 backdrop-blur transition duration-200 group-hover/heart:opacity-100 group-focus-visible:opacity-100 sm:block"
+          >
+            Descubre la sorpresa
+          </span>
+        </span>
+        para conectar talento.
+      </button>
+    </div>
+  </div>
+</footer>
+
+<script>
+  import "../scripts/visit-counter";
+</script>

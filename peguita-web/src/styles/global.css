@@ -1,0 +1,209 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system,
+    "Segoe UI", sans-serif;
+
+  --animate-float: float 7s ease-in-out infinite;
+  --animate-float-slow: float 10s ease-in-out infinite;
+  --animate-float-delayed: float 7s ease-in-out 1.2s infinite;
+
+  @keyframes float {
+    0%,
+    100% {
+      transform: translateY(0);
+    }
+    50% {
+      transform: translateY(-16px);
+    }
+  }
+}
+
+@layer base {
+  html {
+    scroll-behavior: auto;
+    scrollbar-color: #8b5cf6 #f5f3ff;
+    scrollbar-width: thin;
+  }
+
+  body {
+    overflow-x: clip;
+    text-rendering: optimizeLegibility;
+  }
+
+  ::selection {
+    background-color: var(--color-violet-600);
+    color: #fff;
+  }
+
+  ::-webkit-scrollbar {
+    width: 10px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #f5f3ff;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: linear-gradient(180deg, #8b5cf6, #d946ef);
+    border: 2px solid #f5f3ff;
+    border-radius: 9999px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    ::before,
+    ::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+@utility text-gradient {
+  background-image: linear-gradient(100deg, #8b5cf6 0%, #7c3aed 45%, #d946ef 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+@utility bg-grid {
+  background-image: linear-gradient(
+      to right,
+      rgb(124 58 237 / 0.07) 1px,
+      transparent 1px
+    ),
+    linear-gradient(to bottom, rgb(124 58 237 / 0.07) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+@utility bg-grid-white {
+  background-image: linear-gradient(
+      to right,
+      rgb(255 255 255 / 0.08) 1px,
+      transparent 1px
+    ),
+    linear-gradient(to bottom, rgb(255 255 255 / 0.08) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+.easter-egg {
+  display: none;
+}
+
+.easter-egg.is-open {
+  display: flex;
+}
+
+.fx-scanlines {
+  position: fixed;
+  inset: 0;
+  z-index: 80;
+  pointer-events: none;
+  background-image: repeating-linear-gradient(
+    to bottom,
+    transparent 0,
+    transparent 3px,
+    rgb(15 23 42 / 0.022) 4px
+  );
+  mix-blend-mode: multiply;
+}
+
+.fx-scanlines::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    ellipse at center,
+    transparent 55%,
+    rgb(15 23 42 / 0.06)
+  );
+}
+
+[data-nav].is-compact {
+  height: 3.5rem;
+  background-color: rgb(255 255 255 / 0.92);
+  box-shadow: 0 18px 45px -24px rgb(76 29 149 / 0.45);
+}
+
+[data-scroll-progress] {
+  transform: scaleX(0);
+  transform-origin: left;
+}
+
+[data-tilt] {
+  transform-style: preserve-3d;
+  will-change: transform;
+}
+
+[data-tilt]::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  opacity: 0;
+  background: radial-gradient(
+    320px circle at var(--spot-x, 50%) var(--spot-y, 50%),
+    rgb(168 85 247 / 0.14),
+    transparent 65%
+  );
+  transition: opacity 0.3s ease;
+}
+
+[data-tilt]:hover::after {
+  opacity: 1;
+}
+
+[data-magnetic],
+[data-marquee-track] {
+  will-change: transform;
+}
+
+.whatsapp-bubble {
+  animation: whatsapp-in 0.6s cubic-bezier(0.16, 1, 0.3, 1) 0.7s both;
+}
+
+@keyframes whatsapp-in {
+  from {
+    opacity: 0;
+    transform: translateY(18px) scale(0.86);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.heart-bounce {
+  animation: heart-bounce 1.8s ease-in-out infinite;
+  transform-origin: center;
+  will-change: transform;
+}
+
+@keyframes heart-bounce {
+  0%,
+  100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  20% {
+    transform: translateY(-3px) rotate(-6deg) scale(1.1);
+  }
+  40% {
+    transform: translateY(0) rotate(0deg) scale(1);
+  }
+  60% {
+    transform: translateY(-2px) rotate(6deg) scale(1.08);
+  }
+  80% {
+    transform: translateY(0) rotate(0deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .whatsapp-bubble,
+  .heart-bounce {
+    animation: none;
+  }
+}

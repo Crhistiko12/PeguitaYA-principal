@@ -1,0 +1,130 @@
+---
+const links = [
+  { label: "Inicio", href: "#inicio" },
+  { label: "Beneficios", href: "#beneficios" },
+  { label: "Peguita YA PRO", href: "#pro", desktopOnly: true },
+  { label: "Cómo funciona", href: "#como-funciona" },
+  { label: "Contacto", href: "#contacto" },
+];
+---
+
+<div
+  data-scroll-progress
+  aria-hidden="true"
+  class="fixed inset-x-0 top-0 z-[60] h-[3px] origin-left bg-gradient-to-r from-violet-500 via-fuchsia-500 to-violet-500"
+>
+</div>
+
+<header data-site-header class="fixed inset-x-0 top-0 z-50">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <nav
+      data-nav
+      class="mt-3 flex h-16 items-center justify-between rounded-2xl border border-white/70 bg-white/80 px-4 shadow-lg shadow-violet-900/5 backdrop-blur-xl sm:px-6"
+      aria-label="Navegación principal"
+    >
+      <a href="#inicio" class="group flex items-center gap-2.5" aria-label="Peguita YA, inicio">
+        <img
+          src="/app-icon.png"
+          alt=""
+          width="44"
+          height="44"
+          class="h-10 w-10 shrink-0 drop-shadow-md transition duration-300 group-hover:-rotate-6 group-hover:scale-105"
+        />
+        <span class="text-lg font-extrabold tracking-tight text-slate-900">
+          Peguita <span class="text-violet-600">YA</span>
+        </span>
+      </a>
+
+      <ul class="hidden items-center gap-1 md:flex">
+        {
+          links.map((link) => (
+            <li class:list={[link.desktopOnly && "hidden lg:block"]}>
+              <a
+                href={link.href}
+                class="rounded-xl px-4 py-2 text-sm font-semibold text-slate-600 transition hover:bg-violet-50 hover:text-violet-700"
+              >
+                {link.label}
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+
+      <div class="hidden items-center gap-5 md:flex">
+        <span class="hidden items-center gap-2 text-[10px] font-bold uppercase tracking-[0.22em] text-slate-400 xl:flex">
+          <span class="relative flex h-1.5 w-1.5">
+            <span class="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-75"></span>
+            <span class="relative inline-flex h-1.5 w-1.5 rounded-full bg-emerald-500"></span>
+          </span>
+          Sistema en línea
+        </span>
+        <a
+          href="#descargar"
+          data-magnetic
+          class="group inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-violet-600 to-fuchsia-500 px-5 py-2.5 text-sm font-bold text-white shadow-lg shadow-violet-500/30 transition duration-300 hover:shadow-xl hover:shadow-violet-500/40 hover:brightness-110"
+        >
+          Descargar app
+          <svg
+            class="h-4 w-4 transition-transform duration-300 group-hover:translate-x-0.5"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="M5 12h14M13 6l6 6-6 6" />
+          </svg>
+        </a>
+      </div>
+
+      <button
+        id="menu-toggle"
+        type="button"
+        class="inline-flex h-10 w-10 items-center justify-center rounded-xl border border-slate-200 bg-white text-slate-700 transition hover:border-violet-200 hover:text-violet-700 md:hidden"
+        aria-expanded="false"
+        aria-controls="mobile-menu"
+        aria-label="Abrir menú de navegación"
+      >
+        <svg id="icon-open" class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16" />
+        </svg>
+        <svg id="icon-close" class="hidden h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <path d="M6 6l12 12M18 6 6 18" />
+        </svg>
+      </button>
+    </nav>
+
+    <div
+      id="mobile-menu"
+      class="mt-2 hidden rounded-2xl border border-white/70 bg-white/95 p-3 shadow-xl shadow-violet-900/10 backdrop-blur-xl md:hidden"
+    >
+      <ul class="flex flex-col gap-1">
+        {
+          links.map((link) => (
+            <li>
+              <a
+                href={link.href}
+                class="block rounded-xl px-4 py-3 text-sm font-semibold text-slate-700 transition hover:bg-violet-50 hover:text-violet-700"
+              >
+                {link.label}
+              </a>
+            </li>
+          ))
+        }
+        <li class="mt-1">
+          <a
+            href="#descargar"
+            class="flex items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-violet-600 to-fuchsia-500 px-4 py-3 text-sm font-bold text-white shadow-lg shadow-violet-500/30"
+          >
+            Descargar app
+            <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 12h14M13 6l6 6-6 6" />
+            </svg>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</header>

@@ -1,0 +1,295 @@
+---
+const features = [
+  {
+    title: "Búsqueda inteligente",
+    description:
+      "Nuestro algoritmo te muestra las peguitas que encajan con tus habilidades, tu zona y tu disponibilidad.",
+    iconBg: "from-violet-100 to-purple-100 text-violet-600 ring-violet-200/70",
+    paths: [
+      "m21 21-4.35-4.35M17 10.5a6.5 6.5 0 1 1-13 0 6.5 6.5 0 0 1 13 0Z",
+      "M18 3v2M17 4h2",
+      "M6 3v1.5M5.25 3.75h1.5",
+    ],
+  },
+  {
+    title: "Pagos seguros",
+    description:
+      "El pago se libera cuando el trabajo está hecho. Sin sorpresas, sin vueltas y con el respaldo de Peguita YA.",
+    iconBg: "from-emerald-100 to-teal-100 text-emerald-600 ring-emerald-200/70",
+    paths: [
+      "M12 3 19 7v5c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V7l7-4Z",
+      "m9 12 2 2 4-4",
+    ],
+  },
+  {
+    title: "Perfiles verificados",
+    description:
+      "Cada perfil pasa por una revisión para que contrates y te contraten con total confianza.",
+    iconBg: "from-sky-100 to-blue-100 text-sky-600 ring-sky-200/70",
+    paths: [
+      "M9 12.75 11.25 15 15 9.75M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z",
+    ],
+  },
+  {
+    title: "Alertas al instante",
+    description:
+      "Activa las notificaciones y entérate al segundo de las oportunidades que te interesan, antes que nadie.",
+    iconBg: "from-amber-100 to-orange-100 text-amber-600 ring-amber-200/70",
+    paths: [
+      "M14.86 17.08a24 24 0 0 0 5.45-1.31A8.97 8.97 0 0 1 18 9.75V9a6 6 0 0 0-12 0v.75a8.97 8.97 0 0 1-2.31 6.02c1.73.64 3.56 1.09 5.45 1.31m5.72 0a24.26 24.26 0 0 1-5.72 0m5.72 0a3 3 0 1 1-5.72 0",
+    ],
+  },
+  {
+    title: "Chat integrado",
+    description:
+      "Coordina detalles, comparte archivos y resuelve dudas sin salir de la app. Todo queda en un solo lugar.",
+    iconBg: "from-fuchsia-100 to-pink-100 text-fuchsia-600 ring-fuchsia-200/70",
+    paths: [
+      "M8.625 12a.375.375 0 1 1-.75 0 .375.375 0 0 1 .75 0Zm0 0H8.25m4.125 0a.375.375 0 1 1-.75 0 .375.375 0 0 1 .75 0Zm0 0H12m4.125 0a.375.375 0 1 1-.75 0 .375.375 0 0 1 .75 0Zm0 0h-.375M21 12c0 4.556-4.03 8.25-9 8.25a9.764 9.764 0 0 1-2.555-.337A5.972 5.972 0 0 1 5.41 20.97a5.969 5.969 0 0 1-.474-.065 4.48 4.48 0 0 0 .978-2.025c.09-.457-.133-.901-.467-1.226C3.93 16.178 3 14.189 3 12c0-4.556 4.03-8.25 9-8.25s9 3.694 9 8.25Z",
+    ],
+  },
+  {
+    title: "Reseñas reales",
+    description:
+      "Opiniones de personas reales para que elijas con información y construyas tu reputación pega a pega.",
+    iconBg: "from-purple-100 to-indigo-100 text-purple-600 ring-purple-200/70",
+    paths: [
+      "M11.48 3.5a.56.56 0 0 1 1.04 0l2.13 5.11a.56.56 0 0 0 .47.35l5.52.44c.5.04.7.66.32.99l-4.2 3.6a.56.56 0 0 0-.19.56l1.29 5.38a.56.56 0 0 1-.84.61l-4.73-2.88a.56.56 0 0 0-.58 0l-4.73 2.88a.56.56 0 0 1-.84-.61l1.29-5.39a.56.56 0 0 0-.19-.56l-4.2-3.6a.56.56 0 0 1 .32-.99l5.52-.44a.56.56 0 0 0 .47-.35L11.48 3.5Z",
+    ],
+  },
+];
+
+const steps = [
+  {
+    number: "01",
+    title: "Crea tu perfil",
+    description:
+      "Cuéntanos qué sabes hacer y qué buscas. En menos de 2 minutos ya estás dentro de Peguita YA.",
+  },
+  {
+    number: "02",
+    title: "Encuentra tu pega",
+    description:
+      "Explora oportunidades cerca de ti o deja que las alertas inteligentes trabajen por ti.",
+  },
+  {
+    number: "03",
+    title: "Postula y cobra",
+    description:
+      "Envía tu propuesta, llega a un acuerdo y recibe tu pago de forma segura.",
+  },
+];
+
+const marqueeWords = [
+  "Talento",
+  "Oportunidades",
+  "Pagos seguros",
+  "Cero complicaciones",
+  "Peguitas reales",
+  "Futuro laboral",
+];
+---
+
+<section id="beneficios" class="relative scroll-mt-24 overflow-hidden py-24 sm:py-28">
+  <div class="pointer-events-none absolute left-1/2 top-0 h-72 w-[46rem] -translate-x-1/2 rounded-full bg-violet-100/60 blur-3xl"></div>
+
+  <div class="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <div
+      class="relative mb-20 overflow-hidden rounded-2xl border border-violet-100/80 bg-white/70 py-4 sm:mb-24"
+      aria-hidden="true"
+    >
+      <div class="pointer-events-none absolute inset-y-0 left-0 z-10 w-20 bg-gradient-to-r from-white to-transparent"></div>
+      <div class="pointer-events-none absolute inset-y-0 right-0 z-10 w-20 bg-gradient-to-l from-white to-transparent"></div>
+      <div data-marquee-track class="flex w-max will-change-transform">
+        {
+          [0, 1].map(() => (
+            <div class="flex shrink-0 items-center gap-8 pr-8">
+              {marqueeWords.map((word) => (
+                <div class="flex items-center gap-8">
+                  <span class="text-sm font-extrabold uppercase tracking-[0.22em] text-slate-500">
+                    {word}
+                  </span>
+                  <svg
+                    class="h-3.5 w-3.5 shrink-0 text-violet-500"
+                    viewBox="0 0 24 24"
+                    fill="currentColor"
+                    aria-hidden="true"
+                  >
+                    <path d="M13.2 2.6 5.4 13.4c-.3.4 0 .9.5.9h4.6l-1.3 6.8c-.1.6.6.9 1 .5l8.4-11.2c.3-.4 0-.9-.5-.9h-4.9l.9-6.4c.1-.6-.6-.9-.9-.5Z" />
+                  </svg>
+                </div>
+              ))}
+            </div>
+          ))
+        }
+      </div>
+    </div>
+
+    <div class="mx-auto max-w-3xl text-center">
+      <span
+        data-scramble
+        class="inline-flex items-center gap-2 rounded-full border border-violet-200/80 bg-violet-50 px-4 py-1.5 text-xs font-bold uppercase tracking-wider text-violet-700"
+      >
+        ¿Por qué Peguita YA?
+      </span>
+      <h2
+        data-split
+        class="mt-5 text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl lg:text-5xl"
+      >
+        Todo lo que necesitas para trabajar&nbsp;
+        <span class="text-gradient">sin complicarte</span>
+      </h2>
+      <p data-reveal class="mx-auto mt-5 max-w-2xl text-lg leading-relaxed text-slate-600">
+        Diseñamos cada detalle para que encontrar trabajo o contratar talento sea
+        rápido, seguro y hasta divertido.
+      </p>
+    </div>
+
+    <div class="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+      {
+        features.map((feature) => (
+          <div
+            data-tilt="5"
+            data-reveal
+            class="group relative overflow-hidden rounded-3xl border border-slate-100 bg-white p-6 shadow-sm transition duration-300 hover:border-violet-200 hover:shadow-xl hover:shadow-violet-500/10"
+          >
+            <div class="pointer-events-none absolute -right-10 -top-10 h-28 w-28 rounded-full bg-gradient-to-br from-violet-50 to-fuchsia-50 opacity-0 transition duration-300 group-hover:opacity-100" />
+
+            <span
+              class={`relative grid h-12 w-12 place-items-center rounded-2xl bg-gradient-to-br ring-1 ${feature.iconBg}`}
+            >
+              <svg
+                class="h-6 w-6"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                {feature.paths.map((path) => <path d={path} />)}
+              </svg>
+            </span>
+
+            <h3 class="relative mt-5 text-lg font-extrabold text-slate-900">
+              {feature.title}
+            </h3>
+            <p class="relative mt-2 text-sm leading-relaxed text-slate-600">
+              {feature.description}
+            </p>
+          </div>
+        ))
+      }
+    </div>
+
+    <div id="como-funciona" class="mt-24 scroll-mt-28">
+      <div
+        class="relative overflow-hidden rounded-[2rem] bg-gradient-to-br from-violet-700 via-purple-700 to-fuchsia-600 px-6 py-12 text-white shadow-2xl shadow-violet-900/20 sm:px-10 lg:px-14 lg:py-16"
+      >
+        <div class="pointer-events-none absolute inset-0 bg-grid-white opacity-40"></div>
+        <div class="pointer-events-none absolute -right-16 -top-20 h-72 w-72 rounded-full bg-fuchsia-400/30 blur-3xl"></div>
+        <div class="pointer-events-none absolute -bottom-24 -left-16 h-72 w-72 rounded-full bg-violet-400/30 blur-3xl"></div>
+
+        <svg
+          aria-hidden="true"
+          viewBox="0 0 200 200"
+          class="pointer-events-none absolute -bottom-20 -right-10 h-80 w-80 opacity-25 motion-safe:animate-[spin_80s_linear_infinite]"
+        >
+          <defs>
+            <radialGradient id="morphGradient" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#f0abfc" stop-opacity="0.9"></stop>
+              <stop offset="100%" stop-color="#7c3aed" stop-opacity="0.1"></stop>
+            </radialGradient>
+            <path
+              id="morph-target"
+              d="M100,15 C145,20 180,55 178,100 C176,145 145,180 100,185 C55,190 20,155 22,110 C24,65 55,10 100,15 Z"
+            ></path>
+          </defs>
+          <path
+            data-morph-blob
+            fill="url(#morphGradient)"
+            d="M100,20 C140,20 175,45 180,85 C185,125 160,165 120,180 C80,195 35,175 20,135 C5,95 25,50 60,30 C73,22 86,20 100,20 Z"
+          ></path>
+        </svg>
+
+        <div class="relative">
+          <div class="max-w-2xl">
+            <span
+              data-scramble
+              class="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-4 py-1.5 text-xs font-bold uppercase tracking-wider text-violet-100 backdrop-blur"
+            >
+              Simple y rápido
+            </span>
+            <h2 data-split class="mt-5 text-3xl font-extrabold tracking-tight sm:text-4xl">
+              Así de fácil es empezar
+            </h2>
+            <p data-reveal class="mt-4 text-base leading-relaxed text-violet-100 sm:text-lg">
+              Sin papeleo eterno ni procesos complicados. Estas son las tres
+              paradas hacia tu próxima oportunidad.
+            </p>
+          </div>
+
+          <div class="mt-10 grid gap-4 md:grid-cols-3">
+            {
+              steps.map((step, index) => (
+                <div
+                  class="group relative rounded-2xl border border-white/15 bg-white/10 p-6 backdrop-blur transition duration-300 hover:bg-white/15"
+                  data-reveal
+                  style={`--reveal-delay: ${index * 100}ms`}
+                >
+                  <div class="flex items-center justify-between">
+                    <span class="grid h-11 w-11 place-items-center rounded-xl bg-white text-sm font-extrabold text-violet-700 shadow-lg shadow-violet-950/20">
+                      {step.number}
+                    </span>
+                    <svg
+                      class="h-5 w-5 text-white/40 transition duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-white/80"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <path d="M7 17 17 7M8 7h9v9" />
+                    </svg>
+                  </div>
+                  <h3 class="mt-5 text-lg font-bold">{step.title}</h3>
+                  <p class="mt-2 text-sm leading-relaxed text-violet-100/90">
+                    {step.description}
+                  </p>
+                </div>
+              ))
+            }
+          </div>
+
+          <div class="mt-10 flex flex-col items-start gap-4 sm:flex-row sm:items-center">
+            <a
+              href="#descargar"
+              data-magnetic
+              class="group inline-flex items-center gap-2 rounded-xl bg-white px-6 py-3.5 text-sm font-bold text-violet-700 shadow-lg shadow-violet-950/20 transition duration-300 hover:shadow-xl"
+            >
+              Empieza gratis
+              <svg
+                class="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M5 12h14M13 6l6 6-6 6" />
+              </svg>
+            </a>
+            <p class="text-sm text-violet-100/80">
+              Sin comisiones ocultas. Sin letra chiquita.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

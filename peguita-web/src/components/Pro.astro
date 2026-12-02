@@ -1,0 +1,404 @@
+---
+const proBenefits = [
+  "Sin anuncios de Google AdMob",
+  "Perfil de empleador más limpio y enfocado",
+  "Experiencia premium dentro de la app",
+];
+
+const walletSteps = [
+  "Escanea el QR y recarga tu billetera.",
+  "Nuestro equipo humano confirma el pago.",
+  "Los fondos se liberan directo a la app.",
+];
+---
+
+<section
+  id="pro"
+  aria-labelledby="pro-title"
+  class="relative scroll-mt-24 overflow-hidden py-24 sm:py-28"
+>
+  <div
+    class="pointer-events-none absolute left-1/2 top-0 h-80 w-[50rem] -translate-x-1/2 rounded-full bg-fuchsia-100/60 blur-3xl"
+  >
+  </div>
+  <div
+    class="pointer-events-none absolute -bottom-24 -left-24 h-72 w-72 rounded-full bg-violet-100/70 blur-3xl"
+  >
+  </div>
+  <div
+    class="pointer-events-none absolute inset-0 bg-grid opacity-50 [mask-image:radial-gradient(ellipse_at_center,black,transparent_78%)]"
+  >
+  </div>
+
+  <div class="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <div class="mx-auto max-w-3xl text-center">
+      <span
+        class="inline-flex items-center gap-2 rounded-full border border-amber-200/80 bg-amber-50 px-4 py-1.5 text-xs font-bold uppercase tracking-wider text-amber-700"
+      >
+        <svg
+          class="h-3.5 w-3.5"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          aria-hidden="true"
+        >
+          <path d="M3 8.5 7.5 12 12 5l4.5 7L21 8.5 19 18H5L3 8.5Z"></path>
+          <path d="M5 21h14"></path>
+        </svg>
+        <span data-scramble>Peguita YA PRO</span>
+      </span>
+      <h2
+        id="pro-title"
+        data-split
+        class="mt-5 text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl lg:text-5xl"
+      >
+        Tu perfil de empleador, sin anuncios y con más&nbsp;
+        <span class="text-gradient">control</span>
+      </h2>
+      <p data-reveal class="mx-auto mt-5 max-w-2xl text-lg leading-relaxed text-slate-600">
+        Peguita YA PRO es la membresía para empleadores que quieren una
+        experiencia limpia. Y dentro de la app, tu billetera y LibreMap te dan
+        claridad en cada pago y cada postulación.
+      </p>
+    </div>
+
+    <div class="mt-14 grid gap-5 lg:grid-cols-3">
+      <article
+        data-tilt="5"
+        data-reveal
+        class="group relative overflow-hidden rounded-3xl bg-slate-950 p-7 text-white shadow-2xl shadow-violet-950/30 ring-1 ring-white/10"
+      >
+        <div
+          class="pointer-events-none absolute -right-16 -top-16 h-48 w-48 rounded-full bg-amber-400/20 blur-3xl"
+        >
+        </div>
+        <span
+          aria-hidden="true"
+          class="pointer-events-none absolute -right-2 -top-7 text-[7rem] font-black leading-none text-white/[0.04]"
+        >
+          PRO
+        </span>
+
+        <div class="relative">
+          <div class="flex items-center justify-between gap-3">
+            <span
+              class="inline-flex items-center rounded-full border border-amber-300/20 bg-white/10 px-3 py-1 text-[10px] font-bold uppercase tracking-wider text-amber-200"
+            >
+              Membresía para empleadores
+            </span>
+            <span
+              class="grid h-12 w-12 shrink-0 place-items-center rounded-2xl bg-gradient-to-br from-amber-300 to-orange-500 text-slate-950 shadow-lg shadow-amber-500/30"
+            >
+              <svg
+                class="h-6 w-6"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M3 8.5 7.5 12 12 5l4.5 7L21 8.5 19 18H5L3 8.5Z"></path>
+                <path d="M5 21h14"></path>
+              </svg>
+            </span>
+          </div>
+
+          <h3 class="mt-6 text-2xl font-extrabold tracking-tight">
+            Peguita YA <span class="bg-gradient-to-r from-amber-300 to-orange-400 bg-clip-text text-transparent">PRO</span>
+          </h3>
+          <p class="mt-3 text-sm leading-relaxed text-slate-400">
+            Al suscribirte, tu perfil de empleador deja de mostrar anuncios de
+            Google AdMob y se mantiene enfocado en lo importante: contratar
+            talento.
+          </p>
+
+          <ul class="mt-6 space-y-3 text-sm text-slate-300">
+            {
+              proBenefits.map((benefit) => (
+                <li class="flex items-start gap-2.5">
+                  <svg
+                    class="mt-0.5 h-4 w-4 shrink-0 text-amber-300"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2.2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="m5 12 4 4L19 6"></path>
+                  </svg>
+                  <span>{benefit}</span>
+                </li>
+              ))
+            }
+          </ul>
+
+          <a
+            href="#descargar"
+            data-magnetic
+            class="group/cta mt-7 inline-flex items-center gap-2 rounded-xl bg-white px-5 py-3 text-sm font-bold text-slate-900 shadow-lg shadow-black/20 transition duration-300 hover:bg-amber-50"
+          >
+            Quiero ser PRO
+            <svg
+              class="h-4 w-4 transition-transform duration-300 group-hover/cta:translate-x-1"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M5 12h14M13 6l6 6-6 6"></path>
+            </svg>
+          </a>
+          <p class="mt-3 text-[11px] text-slate-500">
+            Disponible como suscripción dentro de la app.
+          </p>
+        </div>
+      </article>
+
+      <article
+        data-tilt="5"
+        data-reveal
+        class="group relative overflow-hidden rounded-3xl border border-slate-100 bg-white p-7 shadow-sm transition duration-300 hover:border-emerald-200 hover:shadow-xl hover:shadow-emerald-500/10"
+      >
+        <div
+          class="pointer-events-none absolute -right-10 -top-10 h-28 w-28 rounded-full bg-gradient-to-br from-emerald-50 to-teal-50 opacity-0 transition duration-300 group-hover:opacity-100"
+        >
+        </div>
+
+        <div class="relative">
+          <div class="flex items-center justify-between gap-3">
+            <span
+              class="inline-flex items-center rounded-full border border-emerald-200 bg-emerald-50 px-3 py-1 text-[10px] font-bold uppercase tracking-wider text-emerald-700"
+            >
+              Billetera móvil
+            </span>
+            <span
+              class="grid h-12 w-12 shrink-0 place-items-center rounded-2xl bg-gradient-to-br from-emerald-100 to-teal-100 text-emerald-600 ring-1 ring-emerald-200/70"
+            >
+              <svg
+                class="h-6 w-6"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M3 7.5A2.5 2.5 0 0 1 5.5 5H19a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5.5A2.5 2.5 0 0 1 3 16.5v-9Z"></path>
+                <path d="M3 8h18"></path>
+                <path d="M16 13h2"></path>
+              </svg>
+            </span>
+          </div>
+
+          <h3 class="mt-6 text-xl font-extrabold tracking-tight text-slate-900">
+            Recarga por QR, confirmación humana
+          </h3>
+          <p class="mt-3 text-sm leading-relaxed text-slate-600">
+            Escanea el QR y recarga. Nuestro equipo humano confirma el pago y,
+            cuando todo está validado, los fondos se liberan directo a la app.
+          </p>
+
+          <div class="mt-6 rounded-2xl border border-emerald-100 bg-gradient-to-br from-emerald-50 to-teal-50 p-4">
+            <div class="flex items-center gap-4">
+              <div
+                class="grid h-20 w-20 shrink-0 place-items-center rounded-2xl bg-white shadow-sm ring-1 ring-emerald-100"
+              >
+                <svg
+                  class="h-12 w-12 text-slate-900"
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                  aria-hidden="true"
+                >
+                  <path d="M3 3h7v7H3V3Zm2 2v3h3V5H5Zm9-2h7v7h-7V3Zm2 2v3h3V5h-3ZM3 14h7v7H3v-7Zm2 2v3h3v-3H5Zm9-2h2v2h-2v-2Zm4 0h3v2h-3v-2Zm-4 4h2v3h-2v-3Zm4 0h3v3h-3v-3Zm-6-2h2v2h-2v-2Zm2 2h2v2h-2v-2Zm2-2h2v2h-2v-2Z"></path>
+                </svg>
+              </div>
+              <div class="min-w-0">
+                <p class="text-xs font-extrabold uppercase tracking-wider text-emerald-700">
+                  Escanea y recarga
+                </p>
+                <p class="mt-1 text-xs leading-relaxed text-slate-600">
+                  Tu saldo se acredita cuando el pago es confirmado por nuestro
+                  equipo.
+                </p>
+              </div>
+            </div>
+
+            <ol class="mt-4 space-y-2.5">
+              {
+                walletSteps.map((step, index) => (
+                  <li class="flex items-start gap-2.5">
+                    <span class="grid h-5 w-5 shrink-0 place-items-center rounded-full bg-emerald-600 text-[10px] font-extrabold text-white">
+                      {index + 1}
+                    </span>
+                    <span class="text-[11px] font-semibold leading-snug text-slate-600">
+                      {step}
+                    </span>
+                  </li>
+                ))
+              }
+            </ol>
+          </div>
+        </div>
+      </article>
+
+      <article
+        data-tilt="5"
+        data-reveal
+        class="group relative overflow-hidden rounded-3xl border border-slate-100 bg-white p-7 shadow-sm transition duration-300 hover:border-sky-200 hover:shadow-xl hover:shadow-sky-500/10"
+      >
+        <div
+          class="pointer-events-none absolute -right-10 -top-10 h-28 w-28 rounded-full bg-gradient-to-br from-sky-50 to-blue-50 opacity-0 transition duration-300 group-hover:opacity-100"
+        >
+        </div>
+
+        <div class="relative">
+          <div class="flex items-center justify-between gap-3">
+            <span
+              class="inline-flex items-center rounded-full border border-sky-200 bg-sky-50 px-3 py-1 text-[10px] font-bold uppercase tracking-wider text-sky-700"
+            >
+              LibreMap
+            </span>
+            <span
+              class="grid h-12 w-12 shrink-0 place-items-center rounded-2xl bg-gradient-to-br from-sky-100 to-blue-100 text-sky-600 ring-1 ring-sky-200/70"
+            >
+              <svg
+                class="h-6 w-6"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M12 21s7-5.4 7-11a7 7 0 1 0-14 0c0 5.6 7 11 7 11Z"></path>
+                <circle cx="12" cy="10" r="2.5"></circle>
+              </svg>
+            </span>
+          </div>
+
+          <h3 class="mt-6 text-xl font-extrabold tracking-tight text-slate-900">
+            Mira qué tan cerca está tu próxima pega
+          </h3>
+          <p class="mt-3 text-sm leading-relaxed text-slate-600">
+            LibreMap usa la ubicación de tu dispositivo para mostrarte dónde
+            estás y la distancia hasta cada trabajo publicado en la app.
+          </p>
+
+          <div
+            aria-hidden="true"
+            class="relative mt-6 h-44 overflow-hidden rounded-2xl border border-sky-100 bg-sky-50"
+          >
+            <div
+              class="absolute inset-0 bg-[linear-gradient(to_right,rgba(14,165,233,0.08)_1px,transparent_1px),linear-gradient(to_bottom,rgba(14,165,233,0.08)_1px,transparent_1px)] bg-[size:28px_28px]"
+            >
+            </div>
+            <svg
+              class="absolute inset-0 h-full w-full"
+              viewBox="0 0 320 180"
+              fill="none"
+            >
+              <path
+                d="M-10 130C50 105 80 145 150 112S250 70 330 92"
+                stroke="#bae6fd"
+                stroke-width="14"
+                stroke-linecap="round"
+              ></path>
+              <path
+                d="M60-10C85 50 50 110 75 190"
+                stroke="#e0f2fe"
+                stroke-width="18"
+                stroke-linecap="round"
+              ></path>
+              <path
+                d="M235-10C215 55 250 105 220 190"
+                stroke="#e0f2fe"
+                stroke-width="18"
+                stroke-linecap="round"
+              ></path>
+              <path
+                d="M150 112 80 50M150 112l95 16"
+                stroke="#7c3aed"
+                stroke-width="2.5"
+                stroke-dasharray="5 5"
+                stroke-linecap="round"
+              ></path>
+              <circle cx="150" cy="112" r="18" fill="#7c3aed" fill-opacity="0.12"></circle>
+              <circle cx="150" cy="112" r="7" fill="#7c3aed" stroke="#fff" stroke-width="3"></circle>
+              <circle cx="80" cy="50" r="5" fill="#0ea5e9" stroke="#fff" stroke-width="2"></circle>
+              <circle cx="245" cy="128" r="5" fill="#0ea5e9" stroke="#fff" stroke-width="2"></circle>
+            </svg>
+            <span
+              class="absolute left-[46.9%] top-[43%] -translate-x-1/2 rounded-full bg-slate-950 px-2.5 py-1 text-[10px] font-bold text-white shadow-lg"
+            >
+              Tú
+            </span>
+            <span
+              class="absolute left-[25%] top-[18%] -translate-x-1/2 rounded-full bg-white px-2 py-1 text-[10px] font-bold text-slate-700 shadow-md ring-1 ring-sky-100"
+            >
+              1.2 km
+            </span>
+            <span
+              class="absolute left-[76%] top-[80%] -translate-x-1/2 rounded-full bg-white px-2 py-1 text-[10px] font-bold text-slate-700 shadow-md ring-1 ring-sky-100"
+            >
+              3.5 km
+            </span>
+            <span
+              class="absolute bottom-3 left-3 rounded-full bg-sky-500/10 px-2.5 py-1 text-[10px] font-bold uppercase tracking-wider text-sky-700"
+            >
+              LibreMap
+            </span>
+          </div>
+
+          <ul class="mt-5 space-y-2 text-xs font-semibold text-slate-600">
+            <li class="flex items-center gap-2">
+              <svg
+                class="h-4 w-4 shrink-0 text-sky-500"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="m5 12 4 4L19 6"></path>
+              </svg>
+              Ubicación del dispositivo
+            </li>
+            <li class="flex items-center gap-2">
+              <svg
+                class="h-4 w-4 shrink-0 text-sky-500"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="m5 12 4 4L19 6"></path>
+              </svg>
+              Distancia a cada trabajo
+            </li>
+          </ul>
+        </div>
+      </article>
+    </div>
+
+    <p data-reveal class="mt-8 text-center text-xs font-semibold text-slate-500">
+      La suscripción PRO y las recargas se gestionan dentro de la app.
+    </p>
+  </div>
+</section>
