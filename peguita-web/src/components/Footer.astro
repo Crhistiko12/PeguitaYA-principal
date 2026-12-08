@@ -76,17 +76,85 @@ const socials = [
           data-reveal
           class="flex flex-col gap-3 sm:flex-row lg:flex-col xl:flex-row lg:justify-end"
         >
-          <a
-            href="inicio"
-            data-magnetic
-            aria-label="Descargar Peguita YA en App Store"
-            class="group flex items-center justify-center gap-3 rounded-2xl bg-white px-5 py-3.5 text-slate-900 transition duration-300 hover:bg-violet-50 hover:shadow-xl hover:shadow-violet-500/20 sm:justify-start"
-          >
-            
-            <span class="text-left">
-              <span class="block text-base font-extrabold leading-tight">Descargar App</span>
-            </span>
-          </a>
+<div class="flex flex-col items-center gap-4">
+
+  <!-- 🔥 Badge de urgencia (prueba social) -->
+ 
+
+  <!-- 🚀 Botón principal -->
+  <a
+    href="/assets/Download/peguitaya.apk"
+    download="PeguitaYA.apk"
+    data-magnetic
+    aria-label="Descargar Peguita YA para Android (APK)"
+    class="download-btn group relative flex items-center justify-center gap-3 overflow-hidden rounded-2xl bg-white px-6 py-4 text-slate-900 shadow-2xl transition duration-300 hover:bg-violet-50 hover:shadow-violet-500/40 sm:justify-start"
+  >
+    <!-- Brillo que cruza al hacer hover -->
+    <span class="shimmer absolute inset-0 -translate-x-full bg-gradient-to-r from-transparent via-white/60 to-transparent"></span>
+
+    <span class="relative text-left">
+      <span class="block text-[11px] font-semibold uppercase tracking-wider text-violet-600">
+        Descarga gratis
+      </span>
+      <span class="block text-lg font-extrabold leading-tight">
+        Peguita YA
+      </span>
+    </span>
+
+    <!-- Flecha rebotando (el "click aquí") -->
+    <span class="arrow-bounce relative ml-1 text-2xl" aria-hidden="true">⬇️</span>
+  </a>
+
+  <!-- 📢 Eslogan -->
+  <p class="text-center text-sm font-semibold text-slate-300 sm:text-left">
+    Instala. Pide. Recibe. <span class="text-violet-400">YA.</span>
+  </p>
+
+  <!-- ✅ Señales de confianza -->
+  <div class="flex items-center gap-3 text-xs text-slate-400">
+    <span>⭐⭐⭐⭐⭐ 4.9/5</span>
+    <span>·</span>
+    <span>📱 Android</span>
+    <span>·</span>
+    <span>✅ 100% Gratis</span>
+  </div>
+</div>
+
+<style>
+  /* Pulso de luz alrededor del botón (llama la atención sin ser molesto) */
+  .download-btn {
+    animation: pulse-glow 2.5s ease-in-out infinite;
+  }
+  @keyframes pulse-glow {
+    0%, 100% {
+      box-shadow: 0 0 0 0 rgba(139, 92, 246, 0.6),
+                  0 10px 30px -10px rgba(139, 92, 246, 0.4);
+    }
+    50% {
+      box-shadow: 0 0 0 12px rgba(139, 92, 246, 0),
+                  0 10px 30px -10px rgba(139, 92, 246, 0.6);
+    }
+  }
+
+  /* Flecha que rebota hacia abajo (dice "descarga aquí") */
+  .arrow-bounce {
+    display: inline-block;
+    animation: bounce-down 1.5s ease-in-out infinite;
+  }
+  @keyframes bounce-down {
+    0%, 100% { transform: translateY(0); }
+    50%      { transform: translateY(6px); }
+  }
+
+  /* Brillo que cruza el botón al pasar el ratón */
+  .shimmer { transition: transform 0.8s ease; }
+  .download-btn:hover .shimmer { transform: translateX(100%); }
+
+  /* Respeta a usuarios que prefieren menos animaciones (accesibilidad) */
+  @media (prefers-reduced-motion: reduce) {
+    .download-btn, .arrow-bounce, .shimmer { animation: none; transition: none; }
+  }
+</style>
         </div>
       </div>
     </div>
