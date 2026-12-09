@@ -86,6 +86,7 @@ const socials = [
     href="/assets/Download/app-Peguitaya.apk"
     download="PeguitaYA.apk"
     data-magnetic
+    data-download-app
     aria-label="Descargar Peguita YA para Android (APK)"
     class="download-btn group relative flex items-center justify-center gap-3 overflow-hidden rounded-2xl bg-white px-6 py-4 text-slate-900 shadow-2xl transition duration-300 hover:bg-violet-50 hover:shadow-violet-500/40 sm:justify-start"
   >
@@ -104,6 +105,23 @@ const socials = [
     <!-- Flecha rebotando (el "click aquí") -->
     <span class="arrow-bounce relative ml-1 text-2xl" aria-hidden="true">⬇️</span>
   </a>
+
+  <!-- 📥 Contador de descargas -->
+  <p
+    data-download-widget
+    aria-live="polite"
+    title="Descargas de la app (aproximado, una por navegador)"
+    class="flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.18em] text-slate-400"
+  >
+    <span class="relative flex h-1.5 w-1.5" aria-hidden="true">
+      <span
+        class="absolute inline-flex h-full w-full rounded-full bg-violet-400 opacity-75 motion-safe:animate-ping"
+      ></span>
+      <span class="relative inline-flex h-1.5 w-1.5 rounded-full bg-violet-500"></span>
+    </span>
+    <span class="tabular-nums text-slate-200" data-download-count>—</span>
+    <span>descargas</span>
+  </p>
 
   <!-- 📢 Eslogan -->
   <p class="text-center text-sm font-semibold text-slate-300 sm:text-left">
@@ -285,4 +303,5 @@ const socials = [
 
 <script>
   import "../scripts/visit-counter";
+  import "../scripts/download-counter";
 </script>

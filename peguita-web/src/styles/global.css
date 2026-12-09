@@ -96,6 +96,36 @@
   display: flex;
 }
 
+.easter-card {
+  scrollbar-width: thin;
+  scrollbar-color: rgb(96 165 250 / 0.45) transparent;
+}
+
+.easter-card::-webkit-scrollbar {
+  width: 6px;
+}
+
+.easter-card::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.easter-card::-webkit-scrollbar-thumb {
+  border-radius: 9999px;
+  background: linear-gradient(
+    to bottom,
+    rgb(96 165 250 / 0.55),
+    rgb(167 139 250 / 0.55)
+  );
+}
+
+.easter-card::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(
+    to bottom,
+    rgb(96 165 250 / 0.8),
+    rgb(167 139 250 / 0.8)
+  );
+}
+
 .fx-scanlines {
   position: fixed;
   inset: 0;
